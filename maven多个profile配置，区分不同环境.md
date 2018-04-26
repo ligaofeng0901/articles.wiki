@@ -1,0 +1,41 @@
+```xml
+<profiles>
+	<profile>
+		<id>development</id>
+		<properties>
+			<profile.dependency.classifier></profile.dependency.classifier>
+		</properties>
+		<activation>
+			<activeByDefault>true</activeByDefault>
+		</activation>
+	</profile>
+	<profile>
+		<id>production</id>
+		<properties>
+			<profile.dependency.classifier>RELEASE</profile.dependency.classifier>
+		</properties>
+		<build>
+			<plugins>
+				<plugin>
+					<groupId>org.codehaus.mojo</groupId>  
+				        <artifactId>aspectj-maven-plugin</artifactId>  
+				        <version>1.8</version>  
+				        <configuration>  
+				        	<showWeaveInfo>true</showWeaveInfo> 
+				        	<source>1.8</source>  
+					        <target>1.8</target>  
+					        <complianceLevel>1.8</complianceLevel>   
+				        </configuration>
+				        <executions>  
+				          <execution>  
+				            <goals>  
+				              <goal>compile</goal>  
+				            </goals>  
+				          </execution>  
+				        </executions>  
+					</plugin>
+				</plugins>
+			</build>
+		</profile>
+	</profiles>
+```
