@@ -33,9 +33,9 @@
 				            </goals>  
 				          </execution>  
 				        </executions>  
-					</plugin>
-				</plugins>
-			</build>
-		</profile>
-	</profiles>
+				</plugin>
+			</plugins>
+		</build>
+	</profile>
+</profiles>
 ```
