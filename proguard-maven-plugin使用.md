@@ -26,6 +26,6 @@
 	</configuration>
 </plugin>
 ```
-##配置说明
-###applymapping
+## 配置说明
+### applymapping
    使用name mapping文件，如果当前模块依赖其他模块，可配置该项，以此保证多个项目打出的jar包中名称替换的一致性。
