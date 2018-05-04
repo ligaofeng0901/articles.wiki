@@ -11,10 +11,10 @@
 			<option>-dontoptimize</option>
 			<option>-dontshrink</option>
 			<option>-keepattributes Exceptions,InnerClasses,Signature,Deprecated,SourceFile,LocalVariable*Table,*Annotation*,Synthetic,EnclosingMethod</option>
-			<option>-keep @com.baidu.dugis.common.proguard.KeepAllNotProguard class * { *; }</option>
-			<option>-keep @com.baidu.dugis.common.proguard.KeepNotProguard class *</option>
-			<option>-keepclassmembers class * { @com.baidu.dugis.common.proguard.KeepNotProguard &lt;fields&gt;; }</option>
-			<option>-keepclassmembers class * { @com.baidu.dugis.common.proguard.KeepNotProguard &lt;methods&gt;; }</option>
+			<option>-keep @com.xxx.common.proguard.KeepAllNotProguard class * { *; }</option>
+			<option>-keep @com.xxx.common.proguard.KeepNotProguard class *</option>
+			<option>-keepclassmembers class * { @com.xxx.common.proguard.KeepNotProguard &lt;fields&gt;; }</option>
+			<option>-keepclassmembers class * { @com.xxx.common.proguard.KeepNotProguard &lt;methods&gt;; }</option>
 			<option>-keepdirectories</option>
 			<option>-applymapping ../other-module/target/proguard_map.txt</option>
 		</options>
